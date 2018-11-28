@@ -79,10 +79,11 @@ input controls.
 
 As shown in the example above, we have two native input controls. One control is
 bound to the `username` variable and the other is bound to the `password` variable.
-We then use the `{{mdc-form}}` component, included with `ember-cli-gatekeeper` to 
+We then use the `{{mdc-form}}` component, included with `ember-cli-gatekeeper`, to 
 bind the `submit` property to the `signIn`. This means that whenever the user clicks 
-a button `type="submit"`, then it will fire the `signIn` action. You should also 
-notice that we are enabling/disabling the sign in button based on the form's validity.
+a button with `type="submit"`, it will fire submit action bound to the `{{mdc-form}}`
+component. You should also notice that we are enabling/disabling the sign in button 
+based on the form's validity.
 
 To use our custom sign in component, we just replace the `gatekeeper-sign-in` component
 with the `solid-sign-in` component in the sign in route template.
