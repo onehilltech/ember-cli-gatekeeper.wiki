@@ -29,8 +29,8 @@ export default Component.extend ({
 
 ### Extend sign in component
 
-Next, let's replace extending the `Component` class with the `SignInComponent`
-from `ember-cli-gatekeeper`. We also need to make sure we
+Next, replace extending the `Component` class with the `SignInComponent`
+from `ember-cli-gatekeeper`.
 
 ```javascript
 import SignInComponent from "ember-cli-gatekeeper/components/gatekeeper-sign-in";
