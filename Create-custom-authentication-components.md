@@ -12,7 +12,7 @@ customize the sign in component for your application.
 
 ### Create the custom component
 
-Let's assume are project is called `Solid`. First, create a new sign in component.
+Let's assume our project is named `Solid`. First, create a new sign in component.
 
     ember g component solid-sign-in
 
