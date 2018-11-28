@@ -67,6 +67,8 @@ Here is an example template for the `solid-sign-in` component that uses native
 input controls.
 
 ```handlebars
+{{!-- app/templates/components/solid-sign-in.js --}}
+
 {{#mdc-form submit=(action "signIn") as |form|}}
   {{input type="text" value=username required=true}}
   {{input type="password" value=password required=true}}
