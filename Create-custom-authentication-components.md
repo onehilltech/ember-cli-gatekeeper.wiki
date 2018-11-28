@@ -20,6 +20,8 @@ This will create a new component (including handlebars template) with code simil
 to the following:
 
 ```javascript
+// app/components/solid-sign-in.js
+
 import Component from "@ember/component";
 
 export default Component.extend ({
@@ -33,6 +35,8 @@ Next, replace extending the `Component` class with the `SignInComponent`
 from `ember-cli-gatekeeper`.
 
 ```javascript
+// app/components/solid-sign-in.js
+
 import SignInComponent from "ember-cli-gatekeeper/components/gatekeeper-sign-in";
 
 export default SignInComponent.extend ({
