@@ -185,3 +185,15 @@ now support reCAPTCHA as part of the sign in process. For invisible, you should
 see the notification tag in the bottom right hand corner (unless you configured
 the `g-recaptcha` component differently. For v2, you should see the *I'm not a robot*
 box.
+
+### Example Files
+
+**Route & Controller Files**
+
+* [app/templates/sign-in/custom-recaptcha.hbs](https://github.com/onehilltech/ember-cli-gatekeeper/blob/master/tests/dummy/app/templates/sign-in/custom-recaptcha.hbs)
+* [app/controllers/sign-in/custom-recaptcha.js](https://github.com/onehilltech/ember-cli-gatekeeper/blob/master/tests/dummy/app/controllers/sign-in/custom-recaptcha.js)
+
+**Component Files**
+
+* [app/components/solid-sign-in-with-recaptcha.js](https://github.com/onehilltech/ember-cli-gatekeeper/blob/master/tests/dummy/app/components/solid-sign-in-with-recaptcha.js)
+* [app/templates/components/solid-sign-in-with-recaptcha.hbs](https://github.com/onehilltech/ember-cli-gatekeeper/blob/master/tests/dummy/app/templates/components/solid-sign-in-with-recaptcha.hbs)
