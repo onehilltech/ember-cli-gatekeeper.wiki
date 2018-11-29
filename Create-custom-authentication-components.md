@@ -148,8 +148,8 @@ send its response to the server for verification.
 
 Now that we added support for reCAPTCHA to the sign in component's implementation, we
 need to add a reCAPTCHA component to the sign in component's template. `ember-cli-gatekeeper`
-installs the `ember-cli-google-recaptcha` addon, which contains the `g-recaptcha-*` 
-component we want to use. 
+installs the [`ember-cli-google-recaptcha`](https://github.com/onehilltech/ember-cli-google/tree/master/packages/ember-cli-google-recaptcha) addon, which contains the 
+`g-recaptcha-*` component we want to use. 
 
 > We assume you have configured `ember-cli-google-recaptcha` per its documentation.
 
