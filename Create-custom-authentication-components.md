@@ -146,6 +146,40 @@ send its response to the server for verification.
 
 ### Add reCAPTCHA to sign in component
 
-Using the sign in component from our example above, let's add the a reCAPTCHA component
-to the `solid-sign-in` component's template.
+Now that we added support for reCAPTCHA to the sign in component's implementation, we
+need to add a reCAPTCHA component to the sign in component's template. `ember-cli-gatekeeper`
+installs the `ember-cli-google-recaptcha` addon, which contains the `g-recaptcha-*` 
+component we want to use. 
 
+Select the variation of reCAPTCHA you want to use in your sign in component:
+
+* `g-recaptcha-v2`
+* `g-recaptcha-invisible`
+
+and add it to the `solid-sign-in.hbs` template file.
+
+```handlebars
+{{#mdc-form submit=(action "signIn") as |form|}}
+  {{input type="text" value=username required=true}}
+  {{input type="password" value=password required=true}}
+
+  {{g-recaptcha-invisible verified=(action "verified")
+                          reset=reset
+                          execute=execute}}
+
+  <button type="submit" disabled={{form.isInvalid}}>Sign In</button>
+{{/mdc-form}}
+```
+
+After adding the component, we must bind the following attributes, which 
+are defined in `SupportsRecaptcha`.
+
+* The `verified` attribute to the `verified` action.
+* The `reset` attribute to the `reset` variable.
+* The `execute` attribute to the `execute` variable.
+
+Once you have bind the attributes above, the `solid-sign-in` component will
+now support reCAPTCHA as part of the sign in process. For invisible, you should
+see the notification tag in the bottom right hand corner (unless you configured
+the `g-recaptcha` component differently. For v2, you should see the *I'm not a robot*
+box.
