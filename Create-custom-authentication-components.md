@@ -1,3 +1,8 @@
+# Table of Contents
+
+[Custom Sign In Component](#custom-sign-in-component)
+[reCAPTCHA Support](#recaptcha-support)
+
 ## Custom Sign In Component
 
 The `ember-cli-gatekeeper` addon provides a default component for to sign in
@@ -109,7 +114,5 @@ custom sign in component for the application.
 
 * [app/components/solid-sign-in.js](https://github.com/onehilltech/ember-cli-gatekeeper/blob/master/tests/dummy/app/components/solid-sign-in.js)
 * [app/templates/components/solid-sign-in.hbs](https://github.com/onehilltech/ember-cli-gatekeeper/blob/master/tests/dummy/app/templates/components/solid-sign-in.hbs)
-
-## Custom Sign Up Component
 
 ## reCAPTCHA Support
