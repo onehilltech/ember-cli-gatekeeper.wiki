@@ -1,7 +1,7 @@
 # Table of Contents
 
-[Custom Sign In Component](#custom-sign-in-component)
-[reCAPTCHA Support](#recaptcha-support)
+* [Custom Sign In Component](#custom-sign-in-component)
+* [reCAPTCHA Support](#recaptcha-support)
 
 ## Custom Sign In Component
 
