@@ -151,6 +151,8 @@ need to add a reCAPTCHA component to the sign in component's template. `ember-cl
 installs the `ember-cli-google-recaptcha` addon, which contains the `g-recaptcha-*` 
 component we want to use. 
 
+> We assume you have configured `ember-cli-google-recaptcha` per its documentation.
+
 Select the variation of reCAPTCHA you want to use in your sign in component:
 
 * `g-recaptcha-v2`
