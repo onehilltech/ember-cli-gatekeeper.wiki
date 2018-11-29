@@ -183,7 +183,7 @@ are defined in `SupportsRecaptcha`.
 Once you have bind the attributes above, the `solid-sign-in` component will
 now support reCAPTCHA as part of the sign in process. For invisible, you should
 see the notification tag in the bottom right hand corner (unless you configured
-the `g-recaptcha` component differently. For v2, you should see the *I'm not a robot*
+the `g-recaptcha-invisible` component differently). For v2, you should see the *I'm not a robot*
 box.
 
 ### Example Files
