@@ -55,7 +55,7 @@ to include the its own class name as well, which we can reference when styling t
 component. If we did not provide the custom class name, then we can just rely on the
 `gatekeeper-sign-in` class name for styling purposes.
 
-> All the attributes available on the `[SignInComponent](https://github.com/onehilltech/ember-cli-gatekeeper/blob/master/addon/components/gatekeeper-sign-in.js)` are available to the
+> All the attributes available on the [`SignInComponent`](https://github.com/onehilltech/ember-cli-gatekeeper/blob/master/addon/components/gatekeeper-sign-in.js) are available to the
 > `solid-sign-in` component.
 
 ### Implement the sign in template
