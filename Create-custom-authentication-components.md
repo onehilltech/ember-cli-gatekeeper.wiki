@@ -116,3 +116,36 @@ custom sign in component for the application.
 * [app/templates/components/solid-sign-in.hbs](https://github.com/onehilltech/ember-cli-gatekeeper/blob/master/tests/dummy/app/templates/components/solid-sign-in.hbs)
 
 ## reCAPTCHA Support
+
+When signing into the application from a untrusted device, such as a web application,
+you need to add reCAPTCHA support to the sign in process as an extra layer of security.
+Fortunately, it is not hard to add reCATPCHA support to a custom sign in component.
+
+### Adding support for reCAPTCHA
+
+First, let's update the `solid-sign-in` component's implementation to support reCAPTCHA.
+We do this by applying the `SupportsRecaptcha` mixin when extending the `SignInComponent`
+class.
+
+```javascript
+// app/components/solid-sign-in.js
+
+import SignInComponent from "ember-cli-gatekeeper/components/gatekeeper-sign-in";
+import SupportsRecaptcha from 'ember-cli-gatekeeper/mixins/supports-recaptcha';
+
+export default SignInComponent.extend (SupportsRecaptcha, {
+  classNames: ['solid-sign-in-with-recaptcha']
+});
+```
+
+In the example above, we changed the `solid-sign-in` class name to `solid-sign-in-with-recaptcha`
+for convenience. By applying the `SupportsRecaptcha` mixin to the sign in component, the 
+sign in component will gain logic to apply reCAPTCHA at the most opportune time. You do 
+not have to do anything else in the component's implementation to enable reCAPTCHA, or
+send its response to the server for verification.
+
+### Add reCAPTCHA to sign in component
+
+Using the sign in component from our example above, let's add the a reCAPTCHA component
+to the `solid-sign-in` component's template.
+
