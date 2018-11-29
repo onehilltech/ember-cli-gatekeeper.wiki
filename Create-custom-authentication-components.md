@@ -50,6 +50,9 @@ to include the its own class name as well, which we can reference when styling t
 component. If we did not provide the custom class name, then we can just rely on the
 `gatekeeper-sign-in` class name for styling purposes.
 
+> All the attributes available on the `[SignInComponent](https://github.com/onehilltech/ember-cli-gatekeeper/blob/master/addon/components/gatekeeper-sign-in.js)` are available to the
+> `solid-sign-in` component.
+
 ### Implement the sign in template
 
 The last step is to implement the sign in component's handlebars template. When 
@@ -94,6 +97,13 @@ with the `solid-sign-in` component in the sign in route template.
 
 Now, just style the `solid-sign-in` component as desired in CSS/SASS, and we have our 
 custom sign in component for the application.
+
+### Example Files
+
+* [app/templates/sign-in/custom.hbs](https://github.com/onehilltech/ember-cli-gatekeeper/blob/master/tests/dummy/app/templates/sign-in/custom.hbs)
+* [app/controllers/sign-in/custom.js](https://github.com/onehilltech/ember-cli-gatekeeper/blob/master/tests/dummy/app/controllers/sign-in/custom.js)
+* [app/components/solid-sign-in.js](https://github.com/onehilltech/ember-cli-gatekeeper/blob/master/tests/dummy/app/components/solid-sign-in.js)
+* [app/templates/components/solid-sign-in.hbs](https://github.com/onehilltech/ember-cli-gatekeeper/blob/master/tests/dummy/app/templates/components/solid-sign-in.hbs)
 
 ## Custom Sign Up Component
 
