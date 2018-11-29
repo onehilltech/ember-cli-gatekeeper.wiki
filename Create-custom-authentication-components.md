@@ -100,8 +100,13 @@ custom sign in component for the application.
 
 ### Example Files
 
+**Route & Controller Files**
+
 * [app/templates/sign-in/custom.hbs](https://github.com/onehilltech/ember-cli-gatekeeper/blob/master/tests/dummy/app/templates/sign-in/custom.hbs)
 * [app/controllers/sign-in/custom.js](https://github.com/onehilltech/ember-cli-gatekeeper/blob/master/tests/dummy/app/controllers/sign-in/custom.js)
+
+**Component Files**
+
 * [app/components/solid-sign-in.js](https://github.com/onehilltech/ember-cli-gatekeeper/blob/master/tests/dummy/app/components/solid-sign-in.js)
 * [app/templates/components/solid-sign-in.hbs](https://github.com/onehilltech/ember-cli-gatekeeper/blob/master/tests/dummy/app/templates/components/solid-sign-in.hbs)
 
